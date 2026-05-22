@@ -2,38 +2,74 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  background-image: url("../images/bg-header-desktop.png");
-  background-repeat: no-repeat;
-  background-size: contain;
-}
-
-@media (max-width: 567px) {
-  body {
-    background-image: url("../images/bg-header-mobile.png");
-  }
-}
-
-.section-container {
-  @apply max-w-6xl mx-auto text-center px-10;
-}
-.btn-container {
-  @apply flex flex-col justify-center w-full space-y-6 text-xl text-white md:flex-row md:space-y-0 md:space-x-4;
-}
-.section-content {
-  @apply max-w-3xl mx-auto leading-9 text-center text-grayishBlue;
-}
-
 @layer base {
-  h3 {
-    @apply mb-8 text-4xl font-bold text-darkGrayishBlue md:text-5xl;
+  html {
+    @apply scroll-smooth;
   }
-  h5 {
-    @apply mb-2 text-2xl font-bold text-darkGrayishBlue;
+
+  body {
+    @apply min-h-screen;
+  }
+
+  img {
+    @apply block max-w-full;
   }
 }
 
-.ficon:hover {
-  filter: invert(53%) sepia(68%) saturate(434%) hue-rotate(121deg)
-    brightness(101%) contrast(94%);
+@layer components {
+  .nav-link {
+    @apply relative inline-flex h-7 items-center text-sm text-white transition-colors duration-200 after:absolute after:-bottom-2 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-white after:transition-all after:duration-200 hover:after:w-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-black;
+  }
+
+  .btn {
+    @apply inline-flex min-h-10 items-center justify-center border-2 border-black px-10 py-2 font-alata text-sm font-bold uppercase tracking-widest text-black transition-colors duration-200 hover:bg-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-4;
+  }
+
+  .creation-card {
+    @apply relative isolate block min-h-32 overflow-hidden bg-black text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-black focus-visible:ring-offset-4 md:min-h-[450px];
+  }
+
+  .creation-card img {
+    @apply h-full w-full object-cover transition duration-300;
+  }
+
+  .creation-card:hover img,
+  .creation-card:focus-visible img {
+    @apply scale-105;
+  }
+
+  .creation-card::after {
+    @apply absolute inset-0 bg-gradient-to-r from-black/70 via-black/20 to-transparent transition duration-300 content-[''] md:bg-gradient-to-t md:from-black/75 md:via-black/15 md:to-transparent;
+  }
+
+  .creation-card:hover::after,
+  .creation-card:focus-visible::after {
+    @apply bg-white/75;
+  }
+
+  .creation-card span {
+    @apply absolute bottom-5 left-5 z-10 max-w-[9rem] font-sans text-2xl uppercase leading-none transition-colors duration-300 md:bottom-8 md:left-10 md:text-3xl;
+  }
+
+  .creation-card:hover span,
+  .creation-card:focus-visible span {
+    @apply text-black;
+  }
+
+  .social-link {
+    @apply relative inline-flex h-7 w-7 items-center justify-center after:absolute after:-bottom-2 after:left-1/2 after:h-0.5 after:w-0 after:-translate-x-1/2 after:bg-white after:transition-all after:duration-200 hover:after:w-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-black;
+  }
+}
+
+#hero {
+  background-image: url("../images/mobile/image-hero.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (min-width: 768px) {
+  #hero {
+    background-image: url("../images/desktop/image-hero.jpg");
+  }
 }

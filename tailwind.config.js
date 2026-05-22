@@ -9,12 +9,17 @@ module.exports = {
         grayishBlue: "hsl(201, 11%, 66%)",
       },
       fontFamily: {
-        sans: ["Bai Jamjuree", " sans - serif"],
+        sans: ["Josefin Sans", " sans-serif"],
+        alata: ["Alata"],
+      },
+      letterSpacing: {
+        widest: ".3em",
       },
     },
+    // Tailwind is mobile-first and works on min-width breakpoints.
     screens: {
       sm: "480px",
-      md: "768px",
+      md: "768px", // min width 768px
       lg: "976px",
       xl: "1440px",
     },

@@ -4,256 +4,292 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Loopstudios landing page built with responsive Tailwind CSS."
+    />
+    <link rel="icon" type="image/png" href="images/favicon-32x32.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@200;400;600&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Clipboard Website</title>
+    <title>Loopstudios | Immersive VR Experiences</title>
   </head>
-  <body>
-    <!-- hero section -->
-    <section id="hero">
-      <div class="section-container mb-40 pt-16">
-        <img src="images/logo.svg" alt="" class="mx-auto my-16" />
+  <body class="bg-white font-alata text-black antialiased">
+    <header id="hero" class="relative min-h-[88svh] overflow-hidden text-white">
+      <div class="absolute inset-0 bg-black/40"></div>
 
-        <h3>A history of everything you copy</h3>
-        <p class="mb-10 text-2xl section-content">
-          Clipboard allows you to track and organize everything you copy.
-          Instantly access your clipboard on all your devices. Download for iOS
-        </p>
+      <div class="container relative z-10 mx-auto max-w-6xl px-6 py-10">
+        <nav class="flex items-center justify-between" aria-label="Primary">
+          <a href="#" aria-label="Loopstudios home">
+            <img src="images/logo.svg" alt="Loopstudios" class="w-36 md:w-48" />
+          </a>
 
-        <!-- buttons -->
-        <div class="btn-container">
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-strongCyan duration-200 hover:opacity-80"
+          <div class="hidden items-center gap-8 md:flex">
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#careers">Careers</a>
+            <a class="nav-link" href="#events">Events</a>
+            <a class="nav-link" href="#creations">Products</a>
+            <a class="nav-link" href="#support">Support</a>
+          </div>
+
+          <button
+            id="menu-button"
+            class="relative z-30 inline-flex h-11 w-11 items-center justify-center md:hidden"
+            type="button"
+            aria-label="Open menu"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
           >
-            Download For iOS</a
-          >
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-lightBlue duration-200 hover:opacity-80"
-          >
-            Download For Mac</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- snppets section -->
-    <section id="snippets">
-      <div class="section-container mb-20">
-        <h3>keep track of your snippet</h3>
-
-        <p class="section-content mb-26 text-xl">
-          Clipboard instantly stores any item you copy in the cloud, meaning you
-          can access your snippets immediately on all your devices. Our Mac and
-          iOS apps will help you organize everything.
-        </p>
-      </div>
-    </section>
-
-    <!-- feature secrion -->
-    <section id="features">
-      <div class="section-container my-20">
-        <div class="relative flex flex-col md:flex-row md:space-x-32">
-          <!-- Image -->
-          <div class="md:w-1/2">
             <img
-              src="images/image-computer.png"
+              id="menu-icon"
+              src="images/icon-hamburger.svg"
               alt=""
-              class="md:absolute top-0 right-[50%]"
+              class="h-5 w-6"
             />
-          </div>
+          </button>
+        </nav>
 
-          <!-- Items Container -->
-          <div
-            class="flex flex-col mt-16 mb-24 space-y-12 text-xl md:w-1/2 md:mb-60 md:text-left md:pl-16"
-          >
-            <!-- Item 1 -->
-            <div>
-              <h5>Quick Search</h5>
-              <p class="max-w-md text-grayishBlue">
-                Easily search your snippets by content, category, web address,
-                application, and more.
-              </p>
-            </div>
-            <!-- Item 2 -->
-            <div>
-              <h5>iCloud Sync</h5>
-              <p class="max-w-md text-grayishBlue">
-                Instantly saves and syncs snippets across all your devices.
-              </p>
-            </div>
-            <!-- Item 3 -->
-            <div>
-              <h5>Completely History</h5>
-              <p class="max-w-md text-grayishBlue">
-                Retrieve any snippets from the first moment you started using
-                the app.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="access">
-      <div class="section-container my-20">
-        <h3>Access Clipboard Anywhere</h3>
-        <p class="section-content mb-24 text-xl">
-          Whether you are on the go, or at your computer, you can access all
-          your Clipboard snippets in a few simple clicks.
-        </p>
-
-        <img src="images/image-devices.png" alt="" class="mx-auto" />
-      </div>
-    </section>
-
-    <!-- super charge section -->
-    <section id="supercharge">
-      <div class="section-container my-20">
-        <h3>super charge your workflow</h3>
-        <p class="section-content mb-16">
-          We've got the tools to boost your productivity.
-        </p>
-
-        <!-- items container -->
         <div
-          class="flex flex-col items-center justify-between space-y-16 md:flex-row md:space-y-0 md:space-x-12"
+          id="mobile-menu"
+          class="fixed inset-0 z-20 hidden bg-black px-6 py-10 md:hidden"
+          aria-hidden="true"
         >
-          <!-- item one  -->
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-blacklist.svg" alt="" class="mb-6" />
-            <h5>create blacklists</h5>
-            <p class="max-w-md text-grayishBlue">
-              Easily search your snippets by content, category, web address,
-              application, and more.
-            </p>
-          </div>
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-text.svg" alt="" class="mb-6" />
-            <h5>Plain Text Snippets</h5>
-            <p class="max-w-md text-grayishBlue">
-              Remove unwanted formatting from copied text for a consistent look.
-            </p>
-          </div>
-          <div class="flex flex-col items-center space-y-5">
-            <img src="images/icon-preview.svg" alt="" class="mb-6" />
-            <h5>Sneak Preview</h5>
-            <p class="max-w-md text-grayishBlue">
-              > Quick preview of all snippets on your Clipboard for easy access.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- references section -->
-    <section id="references">
-      <div
-        class="flex flex-col items-center justify-between max-w-6xl px-10 mx-auto space-y-16 my-44 md:flex-row md:space-y-0"
-      >
-        <img src="images/logo-google.png" alt="" />
-        <img src="images/logo-ibm.png" alt="" />
-        <img src="images/logo-microsoft.png" alt="" />
-        <img src="images/logo-hp.png" alt="" />
-        <img src="images/logo-vector-graphics.png" alt="" />
-      </div>
-    </section>
-
-    <!-- bottom cta section  -->
-    <section id="bottom">
-      <div class="section-container my-20">
-        <h3>Clipboard for iOS And MacOS</h3>
-        <p class="section-content mb-10">
-          Available for free on the App Store. Download for Mac or iOS, sync
-          with iCloud and you're ready to start adding to your clipboard.
-        </p>
-
-        <!-- btn container  -->
-        <div class="btn-container">
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-strongCyan duration-200 hover:opacity-80"
-          >
-            Download For iOS</a
-          >
-          <a
-            href="#"
-            class="p-4 px-8 rounded-full shadow-lg bg-lightBlue duration-200 hover:opacity-80"
-          >
-            Download For Mac</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <!-- the footer  -->
-    <footer class="bg-gray-50">
-      <div class="section-container">
-        <div class="flex flex-col items-center justify-between md:flex-row">
-          <!-- Image -->
-          <img src="images/logo.svg" alt="" class="scale-50" />
-          <!-- Container for Menus & Social -->
+          <img src="images/logo.svg" alt="Loopstudios" class="w-36" />
           <div
-            class="flex flex-col items-center justify-between flex-1 mb-10 space-y-6 md:flex-row md:mb-0 md:space-y-0 text-grayishBlue"
+            class="mt-36 flex flex-col gap-6 font-sans text-3xl uppercase leading-none"
           >
-            <!-- Menus -->
-            <div
-              class="flex flex-col space-y-4 md:flex-row md:ml-24 md:space-x-24 md:space-y-0"
-            >
-              <!-- Menu 1 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div><a href="#" class="hover:text-strongCyan">FAQs</a></div>
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Contact Us</a>
-                </div>
-              </div>
-              <!-- Menu 2 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Privacy Policy</a>
-                </div>
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Press Kit</a>
-                </div>
-              </div>
-              <!-- Menu 3 -->
-              <div class="flex flex-col space-y-4 text-center md:text-left">
-                <div>
-                  <a href="#" class="hover:text-strongCyan">Install Guide</a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Social Icons -->
-            <div class="flex justify-between w-32 py-1">
-              <a href="#"
-                ><img
-                  src="images/icon-facebook.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-              <a href="#"
-                ><img
-                  src="images/icon-twitter.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-              <a href="#"
-                ><img
-                  src="images/icon-instagram.svg"
-                  alt=""
-                  class="duration-200 ficon"
-              /></a>
-            </div>
+            <a href="#about">About</a>
+            <a href="#careers">Careers</a>
+            <a href="#events">Events</a>
+            <a href="#creations">Products</a>
+            <a href="#support">Support</a>
           </div>
+        </div>
+
+        <div
+          class="mt-36 max-w-2xl border-2 border-white p-6 font-sans text-4xl uppercase leading-none sm:text-5xl md:mt-32 md:p-10 md:text-7xl"
+        >
+          Immersive experiences that deliver
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="px-6 py-24 md:py-36">
+        <div class="container relative mx-auto max-w-6xl">
+          <picture>
+            <source
+              media="(min-width: 768px)"
+              srcset="images/desktop/image-interactive.jpg"
+            />
+            <img
+              src="images/mobile/image-interactive.jpg"
+              alt="A person enjoying an interactive virtual reality experience"
+              class="w-full md:w-[64%]"
+            />
+          </picture>
+
+          <div
+            class="bg-white pt-12 text-center md:absolute md:bottom-0 md:right-0 md:w-[48%] md:pl-20 md:pt-20 md:text-left"
+          >
+            <p class="mb-4 text-sm uppercase tracking-[0.3em] text-grayishBlue">
+              Since 2011
+            </p>
+            <h1
+              class="font-sans text-4xl uppercase leading-none text-black md:text-5xl"
+            >
+              The leader in interactive VR
+            </h1>
+            <p class="mt-6 leading-7 text-darkGrayishBlue">
+              Loopstudios produces world-class virtual reality projects for
+              ambitious brands around the globe. Our award-winning creations
+              transform business stories into digital experiences people
+              remember.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="creations" class="px-6 pb-24 md:pb-36">
+        <div class="container mx-auto max-w-6xl">
+          <div class="mb-12 flex items-center justify-center md:justify-between">
+            <h2
+              class="font-sans text-4xl uppercase leading-none text-black md:text-5xl"
+            >
+              Our creations
+            </h2>
+            <a href="#" class="btn hidden md:inline-flex">See all</a>
+          </div>
+
+          <div
+            class="grid gap-6 sm:grid-cols-2 md:grid-cols-4 md:gap-8"
+            aria-label="Featured creations"
+          >
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-deep-earth.jpg"
+                />
+                <img src="images/mobile/image-deep-earth.jpg" alt="" />
+              </picture>
+              <span>Deep earth</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-night-arcade.jpg"
+                />
+                <img src="images/mobile/image-night-arcade.jpg" alt="" />
+              </picture>
+              <span>Night arcade</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-soccer-team.jpg"
+                />
+                <img src="images/mobile/image-soccer-team.jpg" alt="" />
+              </picture>
+              <span>Soccer team VR</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-grid.jpg"
+                />
+                <img src="images/mobile/image-grid.jpg" alt="" />
+              </picture>
+              <span>The grid</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-from-above.jpg"
+                />
+                <img src="images/mobile/image-from-above.jpg" alt="" />
+              </picture>
+              <span>From up above VR</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-pocket-borealis.jpg"
+                />
+                <img src="images/mobile/image-pocket-borealis.jpg" alt="" />
+              </picture>
+              <span>Pocket borealis</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-curiosity.jpg"
+                />
+                <img src="images/mobile/image-curiosity.jpg" alt="" />
+              </picture>
+              <span>The curiosity</span>
+            </a>
+
+            <a class="creation-card" href="#">
+              <picture>
+                <source
+                  media="(min-width: 768px)"
+                  srcset="images/desktop/image-fisheye.jpg"
+                />
+                <img src="images/mobile/image-fisheye.jpg" alt="" />
+              </picture>
+              <span>Make it fisheye</span>
+            </a>
+          </div>
+
+          <div class="mt-9 flex justify-center md:hidden">
+            <a href="#" class="btn">See all</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="support" class="bg-black px-6 py-12 text-white">
+      <div
+        class="container mx-auto flex max-w-6xl flex-col items-center justify-between gap-10 md:flex-row md:items-start"
+      >
+        <div class="flex flex-col items-center gap-7 md:items-start">
+          <a href="#" aria-label="Loopstudios home">
+            <img src="images/logo.svg" alt="Loopstudios" class="w-36" />
+          </a>
+
+          <nav
+            class="flex flex-col items-center gap-5 md:flex-row md:gap-8"
+            aria-label="Footer"
+          >
+            <a class="nav-link" href="#about">About</a>
+            <a id="careers" class="nav-link" href="#">Careers</a>
+            <a id="events" class="nav-link" href="#">Events</a>
+            <a class="nav-link" href="#creations">Products</a>
+            <a class="nav-link" href="#support">Support</a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col items-center gap-6 md:items-end">
+          <div class="flex items-center gap-4">
+            <a class="social-link" href="#" aria-label="Facebook">
+              <img src="images/icon-facebook.svg" alt="" />
+            </a>
+            <a class="social-link" href="#" aria-label="Twitter">
+              <img src="images/icon-twitter.svg" alt="" />
+            </a>
+            <a class="social-link" href="#" aria-label="Pinterest">
+              <img src="images/icon-pinterest.svg" alt="" />
+            </a>
+            <a class="social-link" href="#" aria-label="Instagram">
+              <img src="images/icon-instagram.svg" alt="" />
+            </a>
+          </div>
+          <p class="text-center text-sm text-grayishBlue">
+            &copy; 2026 Loopstudios. Built with Tailwind CSS by Ahmed Wageh.
+          </p>
         </div>
       </div>
     </footer>
+
+    <script>
+      const menuButton = document.querySelector("#menu-button");
+      const mobileMenu = document.querySelector("#mobile-menu");
+      const menuIcon = document.querySelector("#menu-icon");
+      const mobileLinks = mobileMenu.querySelectorAll("a");
+
+      function setMenu(open) {
+        mobileMenu.classList.toggle("hidden", !open);
+        mobileMenu.setAttribute("aria-hidden", String(!open));
+        menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        menuIcon.src = open ? "images/icon-close.svg" : "images/icon-hamburger.svg";
+        document.body.classList.toggle("overflow-hidden", open);
+      }
+
+      menuButton.addEventListener("click", () => {
+        setMenu(mobileMenu.classList.contains("hidden"));
+      });
+
+      mobileLinks.forEach((link) => {
+        link.addEventListener("click", () => setMenu(false));
+      });
+    </script>
   </body>
 </html>
